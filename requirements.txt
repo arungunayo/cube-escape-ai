@@ -1,0 +1,5 @@
+groq
+requests
+rich
+python-dotenv
+pydantic
